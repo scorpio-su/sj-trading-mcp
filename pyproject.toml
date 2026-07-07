@@ -1,0 +1,16 @@
+[project]
+name = "sj-trading-mcp"
+version = "0.1.0"
+description = "永豐 Shioaji MCP Server"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "shioaji>=1.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
