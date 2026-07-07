@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.env/
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.claude/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Credentials & sensitive files
+config/credentials*.txt
+config/credentials*.json
+config/credentials*.csv
+config/ca/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+
+# Project-specific
+*.bak
+*.zip
+
+# Codegraph local index (machine-local cache, not source)
+.codegraph/
+
+# Local MCP server config (machine-local, not project source)
+.mcp.json
+
+# Lock file (keep requirements.txt / pyproject.toml as the source of truth)
+uv.lock
